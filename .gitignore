@@ -1,0 +1,27 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Next.js build output
+/.next/
+/out/
+
+# Local databases
+dev.db
+dev.db-journal
+
+# Uploads cache (keep directory, ignore uploaded customer assets)
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Environment files
+.env*.local
+
+# Typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# OS files
+.DS_Store
+Thumbs.db
